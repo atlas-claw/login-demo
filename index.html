@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acceso Seguro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="login-card" aria-live="polite">
+        <header class="login-card__header">
+          <div class="login-card__logo" aria-hidden="true">🛡️</div>
+          <div>
+            <p class="login-card__eyebrow">Área privada</p>
+            <h1 class="login-card__title">Iniciar sesión</h1>
+            <p class="login-card__subtitle">Usa tus credenciales asignadas</p>
+          </div>
+        </header>
+
+        <form class="login-form" id="loginForm" novalidate>
+          <div class="form-field">
+            <label for="username">Usuario</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="demo"
+              autocomplete="username"
+              required
+            />
+            <p class="form-field__hint">Usuario de prueba: <strong>demo</strong></p>
+          </div>
+
+          <div class="form-field">
+            <label for="password">Contraseña</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="••••••••"
+              autocomplete="current-password"
+              required
+            />
+            <p class="form-field__hint">
+              Contraseña de prueba: <strong>password123</strong>
+            </p>
+          </div>
+
+          <div class="form-row">
+            <label class="checkbox">
+              <input type="checkbox" id="remember" name="remember" />
+              <span>Recordarme</span>
+            </label>
+            <a class="helper-link" href="#" aria-label="¿Olvidaste tu contraseña?">
+              ¿Olvidaste tu contraseña?
+            </a>
+          </div>
+
+          <button type="submit" class="button">Entrar</button>
+        </form>
+
+        <div class="feedback" id="feedback" aria-live="assertive"></div>
+
+        <footer class="login-card__footer">
+          <p>
+            ¿Aún no tienes acceso?
+            <a class="helper-link" href="#">Solicitar cuenta</a>
+          </p>
+        </footer>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
